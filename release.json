@@ -1,0 +1,9 @@
+{
+  "version": "0.4.0-beta21",
+  "build": 48,
+  "source_commit": "a11336a399629abdb55435c399987465f872a2f7",
+  "platforms": [
+    "Android",
+    "Windows x64"
+  ]
+}
